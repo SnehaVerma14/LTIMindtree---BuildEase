@@ -1,0 +1,25 @@
+# Backend
+
+springapp/.mvn/
+springapp/target/
+springapp/src/main/java/com/examly/springapp/config/CrosConfig.java
+junit/
+karma/
+.env
+
+# FrontEnd
+
+angularapp/node_modules/
+angularapp/e2e
+angularapp/karma.conf.js
+angularapp/tsconfig.spec.json
+angularapp/package-lock.json
+angularapp/src/global.ts
+angularapp/.editorconfig
+angularapp/.browserslistrc
+angularapp/src/test.ts
+angularapp/src/app/services/Global.ts
+angularapp/src/app/models/feedback.model.spec.ts
+angularapp/src/app/models/material-request.model.spec.ts
+angularapp/src/app/models/material.model.spec.ts
+angularapp/src/app/models/user.model.spec.ts
